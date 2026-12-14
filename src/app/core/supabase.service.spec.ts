@@ -126,10 +126,10 @@ describe('SupabaseService', () => {
   });
 
   it('construye redirects bajo el base href de GitHub Pages, nunca en localhost', () => {
-    const base = 'https://erdeivih.github.io/CDMPLab/';
+    const base = 'https://davidperezvelasco.github.io/CDMPLab/';
     expect(buildAuthRedirectUrl('', base)).toBe(base);
     expect(buildAuthRedirectUrl('auth/update-password', base)).toBe(
-      'https://erdeivih.github.io/CDMPLab/auth/update-password'
+      'https://davidperezvelasco.github.io/CDMPLab/auth/update-password'
     );
   });
 

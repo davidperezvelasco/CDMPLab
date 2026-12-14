@@ -3,7 +3,7 @@ import { resolve } from 'node:path';
 
 // Contrato del puente en páginas SIMULADAS: no inicia sesión ni escribe en Coach real.
 const coachUrl = 'https://coach.cdmpizarrales.es/prueba-local';
-const labUrl = 'https://erdeivih.github.io/CDMPLab/';
+const labUrl = 'https://davidperezvelasco.github.io/CDMPLab/';
 const png =
   'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVQIHWP4z8DwHwAFgAI/ScL/nwAAAABJRU5ErkJggg==';
 
@@ -31,7 +31,7 @@ async function openFixture(page: Page): Promise<void> {
     }),
   );
   // Las rutas registradas en el contexto también interceptan la nueva pestaña.
-  await page.context().route('https://erdeivih.github.io/CDMPLab/**', (route) =>
+  await page.context().route('https://davidperezvelasco.github.io/CDMPLab/**', (route) =>
     route.fulfill({
       contentType: 'text/html; charset=utf-8',
       body: `<button id="send" onclick="window.opener.postMessage({

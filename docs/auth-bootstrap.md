@@ -32,12 +32,12 @@ de secretos.
 
 1. **[CONFIG] Configurar Supabase Auth (pendiente de sesión en el panel).** En Auth → URL
    Configuration: fijar la **Site URL** de producción y **añadir las Redirect URLs**
-   (`https://erdeivih.github.io/CDMPLab/**` y `http://localhost:4200/**`).
+   (`https://davidperezvelasco.github.io/CDMPLab/**` y `http://localhost:4200/**`).
    Configurar un **SMTP propio** para que confirmaciones y recuperaciones lleguen a
    usuarios reales. Supabase Auth sí envía el correo: su SMTP compartido sirve para
    pruebas limitadas, pero no sustituye un proveedor configurado para producción.
 2. **[HECHO 2026-09-02] Aplicación desplegada.** La build de producción está en
-   `https://erdeivih.github.io/CDMPLab/`, usa la configuración de pestaña C en modo
+   `https://davidperezvelasco.github.io/CDMPLab/`, usa la configuración de pestaña C en modo
    `production` y tiene CI, prueba de rutas directas y fallback SPA en verde.
 3. **[NO EJECUTADO] El administrador registra `<ADMIN_EMAIL>`** desde la app
    (`/auth/register`).

@@ -217,7 +217,7 @@ Resumen de las recomendaciones de Supabase, que aplican igual a este montaje:
    falta dominio.
 2. Poner el **SMTP de Brevo** en Authentication → SMTP (`smtp-relay.brevo.com`, puerto `587`).
 3. Rellenar **Authentication → URL Configuration** con la app publicada:
-   `https://erdeivih.github.io/CDMPLab/` como Site URL y esa misma URL como Redirect.
+   `https://davidperezvelasco.github.io/CDMPLab/` como Site URL y esa misma URL como Redirect.
 4. Activar **leaked password protection**.
 5. Enviar un registro de prueba y una recuperación a un buzón propio.
 

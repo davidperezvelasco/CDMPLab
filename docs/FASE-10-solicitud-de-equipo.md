@@ -201,12 +201,12 @@ Resend o Postmark sí hace falta un dominio verificado (SPF/DKIM/DMARC).
 # Opción SIN dominio (recomendada para empezar):
 supabase secrets set EMAIL_PROVIDER=brevo EMAIL_API_KEY=TU-CLAVE \
   EMAIL_FROM=tu-correo-verificado@ejemplo.com EMAIL_FROM_NAME='CDMPLab' \
-  INVITE_LINK_BASE='https://erdeivih.github.io/CDMPLab/'
+  INVITE_LINK_BASE='https://davidperezvelasco.github.io/CDMPLab/'
 ```
 
 El valor de `INVITE_LINK_BASE` de ESTE proyecto es el de arriba: el repositorio es
-`github.com/Erdeivih/CDMPLab`, así que la app publicada vive en
-`https://erdeivih.github.io/CDMPLab/`. Detalle de las tres opciones (Brevo, remitente de pruebas
+`github.com/davidperezvelasco/CDMPLab`, así que la app publicada vive en
+`https://davidperezvelasco.github.io/CDMPLab/`. Detalle de las tres opciones (Brevo, remitente de pruebas
 de Resend y dominio propio) en `docs/correo-invitaciones.md` §5.1.
 
 `SUPABASE_URL`, `SUPABASE_ANON_KEY` y `SUPABASE_SERVICE_ROLE_KEY` los inyecta la plataforma en las

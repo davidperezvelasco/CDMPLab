@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const labUrl = 'https://erdeivih.github.io/CDMPLab/library';
+  const labUrl = 'https://davidperezvelasco.github.io/CDMPLab/library';
   const labOrigin = new URL(labUrl).origin;
   const selector = 'input[type="file"][name^="src-imagen-ejer["]';
   const maxBytes = 10 * 1024 * 1024;

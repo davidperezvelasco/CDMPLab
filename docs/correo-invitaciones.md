@@ -217,7 +217,7 @@ navegador. La tabla completa, con los valores de ejemplo y los comandos de despl
 | `EMAIL_FROM_NAME`           | `CDMPLab`                             | Por defecto `CDMPLab`. El encabezado se compone como `Nombre <dirección>`.                                                                                                                   |
 | `EMAIL_REPLY_TO`            | `soporte@EJEMPLO.com`                 | Opcional. Si falta, la cabecera no se envía.                                                                                                                                                 |
 | `SUPABASE_SERVICE_ROLE_KEY` | (la inyecta la plataforma)            | **No se define a mano** en Edge Functions alojadas. Se usa solo para registrar el resultado; si falta, la función rechaza antes de abrir intento o enviar. Nunca se registra ni se devuelve. |
-| `INVITE_LINK_BASE`          | `https://erdeivih.github.io/CDMPLab/` | Debe ser `https://`; admite subcarpeta (la build de Pages usa `/CDMPLab/`).                                                                                                                  |
+| `INVITE_LINK_BASE`          | `https://davidperezvelasco.github.io/CDMPLab/` | Debe ser `https://`; admite subcarpeta (la build de Pages usa `/CDMPLab/`).                                                                                                                  |
 
 **`INVITE_LINK_BASE` es la pieza que más fácil se equivoca.** Reglas, y todas se comprueban en
 la puerta local:
@@ -234,11 +234,11 @@ la puerta local:
   `https://USUARIO.github.io/CDMPLab/` (o el dominio propio el día que exista) y el enlace final
   queda `https://USUARIO.github.io/CDMPLab/invitations?invitation=<uuid>`. No se duplican barras.
 
-**El valor exacto de este proyecto**: el repositorio es `github.com/ErDeivih/CDMPLab` (remoto
-`origin`), así que la app publicada está en `https://erdeivih.github.io/CDMPLab/` y el secreto es:
+**El valor exacto de este proyecto**: el repositorio es `github.com/davidperezvelasco/CDMPLab` (remoto
+`origin`), así que la app publicada está en `https://davidperezvelasco.github.io/CDMPLab/` y el secreto es:
 
 ```bash
-supabase secrets set INVITE_LINK_BASE=https://erdeivih.github.io/CDMPLab/
+supabase secrets set INVITE_LINK_BASE=https://davidperezvelasco.github.io/CDMPLab/
 ```
 
 ### 5.1 Sin dominio propio: qué se puede hacer hoy
@@ -259,7 +259,7 @@ supabase secrets set EMAIL_PROVIDER=brevo \
   EMAIL_API_KEY=TU-CLAVE-DE-BREVO \
   EMAIL_FROM=tu-correo-verificado@ejemplo.com \
   EMAIL_FROM_NAME=CDMPLab \
-  INVITE_LINK_BASE=https://erdeivih.github.io/CDMPLab/
+  INVITE_LINK_BASE=https://davidperezvelasco.github.io/CDMPLab/
 ```
 
 y en el panel de Brevo: _Senders, Domains & Dedicated IPs → Senders → Add a sender_ (verifica el

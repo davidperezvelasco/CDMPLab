@@ -8,9 +8,9 @@
 
 Dibuja ejercicios sobre el campo, guárdalos en tu biblioteca y compártelos con el cuerpo técnico.
 
-[![CI](https://github.com/Erdeivih/CDMPLab/actions/workflows/ci.yml/badge.svg)](https://github.com/Erdeivih/CDMPLab/actions/workflows/ci.yml)
-[![Despliegue](https://github.com/Erdeivih/CDMPLab/actions/workflows/pages.yml/badge.svg)](https://github.com/Erdeivih/CDMPLab/actions/workflows/pages.yml)
-[![App](https://img.shields.io/badge/app-abrir%20CDMPLab-3056d3)](https://erdeivih.github.io/CDMPLab/)
+[![CI](https://github.com/davidperezvelasco/CDMPLab/actions/workflows/ci.yml/badge.svg)](https://github.com/davidperezvelasco/CDMPLab/actions/workflows/ci.yml)
+[![Despliegue](https://github.com/davidperezvelasco/CDMPLab/actions/workflows/pages.yml/badge.svg)](https://github.com/davidperezvelasco/CDMPLab/actions/workflows/pages.yml)
+[![App](https://img.shields.io/badge/app-abrir%20CDMPLab-3056d3)](https://davidperezvelasco.github.io/CDMPLab/)
 
 <img src="docs/screenshots/fase-ux-final/escritorio-jugadores-colores.png" alt="Pizarra con jugadores y materiales" width="820" />
 
@@ -41,7 +41,7 @@ Dibuja ejercicios sobre el campo, guárdalos en tu biblioteca y compártelos con
 
 ## Empezar a usarla
 
-**Solo quieres usarla:** entra en **[erdeivih.github.io/CDMPLab](https://erdeivih.github.io/CDMPLab/)**. No hay que instalar nada.
+**Solo quieres usarla:** entra en **[davidperezvelasco.github.io/CDMPLab](https://davidperezvelasco.github.io/CDMPLab/)**. No hay que instalar nada.
 
 **Quieres ejecutarla en tu ordenador** (necesitas **Node 22**, la CLI de Angular pide 22.22.3 o superior):
 
@@ -98,6 +98,10 @@ Este repositorio tiene reglas propias y **se comprueban**: nada de pruebas silen
 ## Seguridad (lo importante en una línea)
 
 La barrera real son las **reglas del servidor** (RLS y funciones), no la interfaz: la app solo deja de ofrecer lo que el servidor va a rechazar. Las claves privadas **nunca** van en el repositorio ni en el navegador, y `.env` está ignorado por git.
+
+## Presentación
+
+[Ficha de presentación en el portfolio](https://davidperezvelasco.github.io/proyectos/cdmplab/)
 
 ---
 
