@@ -99,8 +99,6 @@ Este repositorio tiene reglas propias y **se comprueban**: nada de pruebas silen
 
 La barrera real son las **reglas del servidor** (RLS y funciones), no la interfaz: la app solo deja de ofrecer lo que el servidor va a rechazar. Las claves privadas **nunca** van en el repositorio ni en el navegador, y `.env` está ignorado por git.
 
-> ⚠️ Durante el desarrollo se compartieron claves de correo fuera del gestor de secretos. Hay que **rotarlas** antes de ampliar el acceso al cuerpo técnico.
-
 ---
 
 <sub>Proyecto independiente. El prefijo `entrenolab:` de `localStorage`, las clases `.entrenolab-*` y el atributo `data-entrenolab-mode` se conservan por compatibilidad con los datos y las pruebas ya existentes: no son texto visible.</sub>
